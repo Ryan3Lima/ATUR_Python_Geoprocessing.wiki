@@ -7,6 +7,8 @@ Github is a web-based platform used for version control and collaborative softwa
 
 ### 2. Cyverse
 
+CyVerse is a cyberinfrastructure platform designed to support life sciences research by providing researchers with access to computational resources, data storage, and tools for data analysis and management. It was initially known as the iPlant Collaborative and is funded by the National Science Foundation (NSF).
+
 ### 3. Zotero
 
 # Applications for Geoprocessing in Python
