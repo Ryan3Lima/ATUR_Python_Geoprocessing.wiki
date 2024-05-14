@@ -62,7 +62,13 @@ Welcome to the ATUR_Python_Geoprocessing wiki!
 ## Machine Learning and Remote Sensing Libraryes
 
 ### 1. Scikit-learn:
-### 2. EarthPy:
-### 3. Rasterio:
+- A machine learning library that provides simple and efficient tools for data mining and analysis
+- often used in conjuction with geospatial data for predictive modeling
 
+### 2. EarthPy:
+- A library for working with spatial data and earth science.
+- Simplifies Common tasks in remote sensing and spatial data analysis
+
+### 3. Rasterio:
+- Already mentioned Above, but specifically important for handling remote sensing raster data
  
