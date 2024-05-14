@@ -10,7 +10,7 @@ Welcome to the ATUR_Python_Geoprocessing wiki!
 - Allows easy sharing and collaboration on notebooks, and is well-suited for geospatial data processing and visualization in the cloud
 
 # Useful Python Geoprocessing Libraries
-## Core Geospatial Libraries
+**Core Geospatial Libraries**
 ### GDAL (Geospatial Data Abstraction Library)
 - A low-level library for reading and writing raster and vector geospatial data formats
 - supports a wide range of formats including GeoTIFF, SHP, KML, and more
