@@ -5,13 +5,20 @@ This Wiki is intended to provide a quick reference for getting into geoprocessin
 ### 1. Github
 Github is a web-based platform used for version control and collaborative software development. It primarily hosts repositories for storing and managing code, making it easier for developers to work together on projects.
 **Key features of Github include:**
--**Repositories:** Storage spaces for projects where files, documentation, and code are kept. Repositories can be public or private.
--Version Control: Uses Git, a distributed version control system, to track changes to code, allowing multiple developers to work on a project simultaneously without conflict.
--**Collaboration:** Facilitates collaboration through features like pull requests, which allow developers to propose changes to a codebase, and issue tracking for managing bugs and feature requests.
--**Branching and Merging:** Developers can create branches to work on features or fixes independently of the main codebase and then merge changes back when ready.
--**Continuous Integration/Continuous Deployment (CI/CD):** Integrates with various CI/CD tools to automate testing and deployment of code.
--**Documentation and Wikis:** Supports comprehensive project documentation and wikis for better project management and knowledge sharing.
--**Community and Social Features:** Users can follow other developers, star repositories to show appreciation, and fork repositories to create personal copies for experimentation.
+- **Repositories:** Storage spaces for projects where files, documentation, and code are kept. Repositories can be public or private.
+
+- **Version Control:** Uses Git, a distributed version control system, to track changes to code, allowing multiple developers to work on a project simultaneously without conflict.
+
+- **Collaboration:** Facilitates collaboration through features like pull requests, which allow developers to propose changes to a codebase, and issue tracking for managing bugs and feature requests.
+
+- **Branching and Merging:** Developers can create branches to work on features or fixes independently of the main codebase and then merge changes back when ready.
+
+- **Continuous Integration/Continuous Deployment (CI/CD):** Integrates with various CI/CD tools to automate testing and deployment of code.
+
+- **Documentation and Wikis:** Supports comprehensive project documentation and wikis for better project management and knowledge sharing.
+
+- **Community and Social Features:** Users can follow other developers, star repositories to show appreciation, and fork repositories to create personal copies for experimentation.
+
 ### 2. Cyverse
 ### 3. Zotero
 
