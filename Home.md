@@ -1,15 +1,7 @@
 **Welcome to the ATUR_Python_Geoprocessing wiki!**
 This Wiki is intended to provide a quick reference for getting into geoprocessing in python. This repository and Wiki provide examples on how various python data processing was done for the [Arizona Tri-University Recharge and Water Reliability Project](https://ccass.arizona.edu/arizona-tri-university-recharge-and-water-reliability-project) (ATUR)
 
-#  Workflow and Data Storage tools and Applications
-### 1. [Github](https://github.com/Ryan3Lima/ATUR_Python_Geoprocessing/wiki/Github)
-Github is a web-based platform used for version control and collaborative software development. It primarily hosts repositories for storing and managing code, making it easier for developers to work together on projects.
 
-### 2. Cyverse
-
-CyVerse is a cyberinfrastructure platform designed to support life sciences research by providing researchers with access to computational resources, data storage, and tools for data analysis and management. It was initially known as the iPlant Collaborative and is funded by the National Science Foundation (NSF).
-
-### 3. Zotero
 
 # Applications for Geoprocessing in Python
 ### 1. Jupyter Notebooks:
