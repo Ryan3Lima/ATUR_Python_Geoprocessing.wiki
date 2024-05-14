@@ -1,0 +1,68 @@
+Welcome to the ATUR_Python_Geoprocessing wiki!
+
+# Applications for Geoprocessing in Python
+### 1. Jupyter Notebooks:
+- An open-source web applicatioin for creating and sharing documents that contain live code, equations, visualizations, and narrative text.
+- Widely used for data analysis and visualization, including geospatial data.
+
+### 2. Google Colab:
+- A free cloud service based on Juptyer Notebooks, offering free GPU and TPU acceleration.
+- Allows easy sharing and collaboration on notebooks, and is well-suited for geospatial data processing and visualization in the cloud
+
+# Useful Python Geoprocessing Libraries
+## Core Geospatial Libraries
+### GDAL (Geospatial Data Abstraction Library)
+- A low-level library for reading and writing raster and vector geospatial data formats
+- supports a wide range of formats including GeoTIFF, SHP, KML, and more
+
+### 1. Shapely:
+- A library for manipulation and analysis of planar geometric objects.
+- Provides functions for geometric operations like creating, analyzing, and manipulating shapes.
+
+### 2. Fiona:
+- A library for reading and writing vector data (e.g., shapefiles)
+- Works with GDAL to provide a pythonic API for vector data operations
+
+### 3. GeoPandas:
+- An extension of Pandas that simplifies working with geospatial data 
+- Supports handling, manipulation, and analysis of vector data with geometric operations.
+
+### 4. Rasterio:
+- A library for reading and writing geospatial raster data.
+- Provides a pythonic interface for GDAL's raster functionality, making it easier to work with raster data
+
+## Visualization Libraries
+
+### 1.  Matplotlib and Basemap:
+- Matplotlib is a general-purpose plotting library. Basemap is an extension of Matplotlib for plotting 2D data on maps
+- Useful for creating static map visualizations
+
+### 2. Folium:
+- A library for creating interactive maps using leflet.js.
+- Allows easy overlay of data on interactive web maps.
+
+### 3. Plotly:
+- An interactive graphing library that supports various types of plots, including maps
+- Allows creation of interactive web-based visualizations
+
+## Specialized Geospatial Libraries 
+
+### 1. PyProj:
+- A library for performing cartographic transformations and geodetic computations.
+- Allows Conversion between different coordinate reference systems (CRS)
+
+### 2. Cartopy:
+- A library for cartographic projections and geospatial data visualizations 
+- Built on Matplotlib and supports creating publication-quality maps
+
+### 3. PySAL (Python Spatial Analysis Library):
+- A Library for spatial data analysis.
+- Provides tools for spatial econometrics, clustering, and regionalization.
+
+## Machine Learning and Remote Sensing Libraryes
+
+### 1. Scikit-learn:
+### 2. EarthPy:
+### 3. Rasterio:
+
+ 
